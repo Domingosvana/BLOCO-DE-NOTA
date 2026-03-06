@@ -1,75 +1,51 @@
-# 📝 Bloco de Nota
+# Bloco de Notas
 
-Aplicativo Android simples para gerenciamento de notas.
-O usuário pode **criar, editar, atualizar e deletar notas**, com os dados sendo armazenados no **Firebase**.
+Aplicativo Android para criação e gerenciamento de notas utilizando Firebase.
 
-Este projeto foi desenvolvido para praticar **Jetpack Compose e integração com Firebase**.
+## ✨ Features
 
----
+- Criar notas
+- Atualizar notas
+- Deletar notas
+- Persistência em Firebase
 
-# 📱 Funcionalidades
+## 🛠 Tech Stack
 
-* ➕ Criar notas
-* ✏️ Editar notas
-* 🔄 Atualizar notas
-* 🗑 Deletar notas
-* ☁️ Armazenamento no Firebase
+- Kotlin
+- Jetpack Compose
+- Firebase Firestore
+- Navigation Compose
 
----
+## 🏗 Architecture
 
-# 🛠 Tecnologias Utilizadas
+O projeto utiliza uma arquitetura simples baseada em separação de responsabilidades:
 
-* Kotlin
-* Jetpack Compose
-* Firebase Firestore
-* Navigation Compose
-* Material 3
+- Model
+- Screen
+- Navigation
 
----
+## 📸 Screenshots
 
-# 🏗 Estrutura do Projeto
+(imagens aqui)
 
-O projeto está organizado nas seguintes camadas:
+## 📚 Lessons Learned
 
-```
-📦 projeto
- ┣ 📂 model
- ┃ ┗ Modelos de dados das notas
- ┣ 📂 navigation
- ┃ ┗ Gerenciamento de rotas entre telas
- ┣ 📂 screen
- ┃ ┗ Interfaces do aplicativo (UI)
-```
+- Integração com Firebase
+- CRUD com Firestore
+- Navegação entre telas no Compose
+- Organização de projeto Android
 
----
+## 🚀 Future Improvements
 
-# 📸 Capturas de Tela
+- Offline support
+- Melhorar UI/UX
+- Adicionar autenticação
 
-| Tela Principal                       | Criar Nota                       |
-| ------------------------------------ | -------------------------------- |
-| ![](screenshots/tela_principal.jpeg) | ![](screenshots/tela_criar.jpeg) |
+## 🤝 Contributing
 
----
+Contributions are welcome!  
+Feel free to fork this repository and submit pull requests.
 
-# 🧠 O que eu aprendi
+## 📄 License
 
-* Como integrar **Firebase com Android**
-* Como criar telas usando **Jetpack Compose**
-* Como organizar um projeto Android
-* Como implementar **CRUD no Firebase**
-* Como navegar entre telas com **Navigation Compose**
-
----
-
-# 🚀 Melhorias Futuras
-
-* Implementar autenticação de usuário
-* Adicionar modo offline
-* Melhorar UI/UX
-* Adicionar categorias de notas
-
----
-
-# 👨‍💻 Autor
-
-Desenvolvido por **Domingos Vana**
+This project is licensed under the MIT License.
