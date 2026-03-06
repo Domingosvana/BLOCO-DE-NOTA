@@ -26,7 +26,12 @@ O projeto utiliza uma arquitetura simples baseada em separação de responsabili
 
 ## 📸 Screenshots
 
-(imagens aqui)
+<p float="left">
+  <img src="screenshots/tela_plash.png" width="200" />
+  <img src="screenshots/tela_lista.png" width="200" />
+  <img src="screenshots/tela_editar.png" width="200" />
+<img src="screenshots/tela_atualizar.png" width="200" />
+</p>
 
 ## 📚 Lessons Learned
 
